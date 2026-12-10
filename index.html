@@ -222,7 +222,7 @@ footer .wrap{padding-block:24px;display:flex;justify-content:space-between;gap:1
       <div>
         <h3>OCN</h3>
         <p class="sum">Mapping research, flows, and wireframes for an AI-powered ocean-health dashboard, from MVP strategy to an investor demo.</p>
-        <div class="tags"><span class="tag">Market research</span><span class="tag">Task &amp; user flows</span><span class="tag">Spatial research</span><span class="tag">Wireframing</span></div>
+        <div class="tags"><span class="tag">Market research</span><span class="tag">Task &amp; user flows</span><span class="tag">Spatial research</span><span class="tag">Wireframing</span><span class="tag">Usability testing</span></div>
       </div>
       <span class="meta"><span class="label">UX Researcher</span><span class="stat">Demo in 2 weeks, not 4</span></span>
     </a></li>
@@ -267,7 +267,7 @@ footer .wrap{padding-block:24px;display:flex;justify-content:space-between;gap:1
   <div class="cs-head">
     <p class="label" style="margin-top:20px">Case study · Ocean data platform</p>
     <h1 style="margin-top:10px">OCN</h1>
-    <p class="lede">OCN uses mapping, buoy-mounted sensors, and AI to track and forecast ocean health. I helped define who the MVP was for, shaped the site's information architecture, and owned the map.</p>
+    <p class="lede">OCN is an ocean-health monitoring tool that combines spatial analysis, buoy-mounted sensors, and AI to track ocean conditions in real time and forecast trends. When I joined, the team was stuck on how to build the platform. I helped set its direction, defined how its data should be mapped, and tested the dashboard with users.</p>
   </div>
   <dl class="record">
     <div><dt>Role</dt><dd>UX Researcher</dd></div>
@@ -275,81 +275,100 @@ footer .wrap{padding-block:24px;display:flex;justify-content:space-between;gap:1
     <div class="wide"><dt>How I joined</dt><dd>Applied directly to OCN's VP of Strategy when the team was looking for researchers</dd></div>
     <div class="wide"><dt>Team</dt><dd>2 UX researchers, 3 UX designers, CEO and VP of Strategy</dd></div>
     <div class="wide"><dt>Tools</dt><dd>Moqups, Figma</dd></div>
-    <div class="full"><dt>Methods</dt><dd>Market research · HMW analysis · Journey maps · Task flows · Spatial aggregation research · Storyboarding workshops · Lo- and mid-fi wireframing · Usability testing</dd></div>
+    <div class="full"><dt>Methods</dt><dd>Competitive analysis · HMW analysis · Journey maps · Task flows · Spatial aggregation research · Design studio · Lo- and mid-fi wireframing · Usability testing</dd></div>
   </dl>
 
   <div class="cs-body">
     <section class="cs-section">
-      <h2>Context</h2>
+      <h2>Overview</h2>
       <div class="prose">
-        <p>OCN aims to unite the world's ocean data and make collecting it practical. When I joined, it had no way to display that data. Our team of four was brought on to launch the MVP, with three goals:</p>
+        <p>Our team of five UX researchers and designers was brought on to launch OCN's MVP, with two goals:</p>
         <ol>
-          <li>Find user pain points and business opportunities in the ocean-mapping market.</li>
-          <li>Build a product demo for investor meetings.</li>
-          <li>Work with Design on an accessible, AI-assisted mapping dashboard, and test it with users.</li>
+          <li>Update and refine the user personas to identify the user base and guide the final designs.</li>
+          <li>Work with the Design team on a data-driven, accessible mapping dashboard, and test it with users.</li>
         </ol>
         <figure><button class="zoom" type="button" aria-label="Enlarge figure 1"><img class="shot" src="ocn-1.jpeg" alt="OCN marketing banner: Monitoring the ocean for a healthier world" loading="lazy"></button><figcaption><b>FIG 1</b>What OCN does.</figcaption></figure>
       </div>
     </section>
 
     <section class="cs-section">
-      <h2>Strategy and flows</h2>
+      <h2>Discovery research</h2>
       <div class="prose">
-        <p>Discovery was mostly done, but the team was stuck on how to show data on the map, chart ocean metrics, and organize pages. While my colleague built Jobs-to-be-Done personas, I led the mapping research. Drawing on my GIS expertise and other platforms, I answered all 21 How-Might-We statements from earlier phases and narrowed the work to three problems to solve before launch:</p>
+        <p>An earlier phase, led by the VP of Strategy and a UX designer, had produced rough drafts of competitors, personas, and How-Might-We (HMW) statements that still needed analysis.</p>
+        <p>The competitor list had more than 30 entries. I reviewed all of them and identified the top five, comparing their potential user groups, subscription models, how they display data, and their data partners.</p>
+        <p>I then answered all 21 HMW statements, drawing on the earlier data and my own GIS domain knowledge, and narrowed the work to three problems to solve before launch:</p>
         <ul>
           <li>Scaling complexity up or down for different users</li>
           <li>Layering multiple data sets cohesively</li>
           <li>Comparing elements over time</li>
         </ul>
-        <p>I mapped task flows for every Required MVP feature (such as saved searches, switching from Map View to Data Analysis, and viewing data over time) and a journey map for each persona, tracing their path through the dashboard to the information they need, like monitoring areas of concern or finding healthy areas to invest in.</p>
+      </div>
+    </section>
+
+    <section class="cs-section">
+      <h2>Strategy research</h2>
+      <div class="prose">
+        <p>Using the refined personas, I built a journey map for each one, tracing their path through the dashboard to the information they need, such as monitoring areas of concern or finding healthy areas to invest in. I also mapped task flows for every required MVP feature, including saved searches, switching from Map View to Data Analysis, and viewing data over time.</p>
+        <p>This work cleared several roadblocks in the product strategy: how to show data on the map, how to chart ocean metrics, and how to organize content on each page.</p>
         <div class="fig-pair">
-          <figure><button class="zoom" type="button" aria-label="Enlarge figure 2"><img class="shot" src="ocn-2.png" alt="Blurred user flow diagram with blue and green steps" loading="lazy"></button><figcaption><b>FIG 2</b>User flows by user role (blurred for privacy).</figcaption></figure>
+          <figure><button class="zoom" type="button" aria-label="Enlarge figure 2"><img class="shot" src="ocn-2.png" alt="Blurred user flow diagram with blue and green steps" loading="lazy"></button><figcaption><b>FIG 2</b>User flows taken by each persona (blurred for privacy).</figcaption></figure>
           <figure><button class="zoom" type="button" aria-label="Enlarge figure 3"><img class="shot" src="ocn-3.png" alt="Blurred task flow diagram with red, orange, and yellow steps" loading="lazy"></button><figcaption><b>FIG 3</b>Task flows for MVP requirements (blurred for privacy).</figcaption></figure>
         </div>
-      </div>
-    </section>
-
-    <section class="cs-section">
-      <h2>Mapping research</h2>
-      <div class="prose">
-        <p>The team kept stalling on what spatial unit to aggregate ocean data to. I found there was no universal standard, identified four models OCN could follow, and presented them in a research report.</p>
+        <h3>A standard unit for ocean data</h3>
+        <p>A recurring roadblock was what unit of measure ocean data should be aggregated to, and whether a universal standard existed. I led the research and found there wasn't one. I identified four models OCN could follow, wrote them up in a research report, and presented my findings to the team.</p>
         <div class="callout">
           <p class="label">Recommendation</p>
-          <p>Match the standard of the satellite imagery OCN is likely to use. It integrates seamlessly and scales up to remote areas that need less detail.</p>
+          <p>Follow the standards of the satellite imagery OCN is likely to use. It gives the most seamless results, integrates easily with that imagery, and scales up to larger, remote areas of ocean that need less detailed analysis.</p>
         </div>
-        <figure><button class="zoom" type="button" aria-label="Enlarge figure 4"><img class="shot" src="ocn-4.jpeg" alt="Presentation title slide: Identifying a Standard Unit of Measure to Aggregate Map Data, presented by Nicki Young" loading="lazy"></button><figcaption><b>FIG 4</b>Title slide from my research presentation.</figcaption></figure>
+        <div class="fig-pair">
+          <figure><button class="zoom" type="button" aria-label="Enlarge figure 4"><img class="shot" src="ocn-4.jpeg" alt="Presentation title slide: Identifying a Standard Unit of Measure to Aggregate Map Data, presented by Nicki Young" loading="lazy"></button><figcaption><b>FIG 4</b>Title page of my research readout.</figcaption></figure>
+          <figure><button class="zoom" type="button" aria-label="Enlarge figure 5"><img class="shot" src="ocn-enc.jpeg" alt="Nautical chart of a coastline overlaid with nested grid cells of different sizes" loading="lazy"></button><figcaption><b>FIG 5</b>Electronic Navigational Chart (ENC) of a coastline, showing nested grid cells (NOAA ENC Design Handbook, 2023).</figcaption></figure>
+        </div>
       </div>
     </section>
 
     <section class="cs-section">
-      <h2>Investor demo</h2>
+      <h2>A new problem: the demo</h2>
       <div class="prose">
-        <p>Mid-sprint, the CEO asked for a demo for upcoming investor meetings. We storyboarded, sketched, and voted on screens; I then led wireframing in Moqups, iterating twice before handing off to the designers.</p>
+        <p>With discovery and strategy done, we began designing the login and home screens, and the other researcher and I started recruiting for usability testing. Then, mid-sprint, the CEO asked for a working, interactive demo for upcoming investor meetings, due within four weeks. We paused and mapped what the demo would need.</p>
+        <figure><button class="zoom" type="button" aria-label="Enlarge figure 6"><img class="shot" src="ocn-flow.jpeg" alt="Simplified user flow of color-coded sticky notes across the dashboard pages" loading="lazy"></button><figcaption><b>FIG 6</b>Simplified user flow through the dashboard pages.</figcaption></figure>
+        <h3>Design studio</h3>
+        <p>To move fast, the UX team and VP of Strategy ran a design studio to ideate, sketch, and critique each other's ideas. We storyboarded the key functions, named the screen where each would happen, sketched those screens, and voted on the sketches that showed the features best.</p>
+        <div class="fig-pair">
+          <figure><button class="zoom" type="button" aria-label="Enlarge figure 7"><img class="shot" src="ocn-10.jpeg" alt="Hand-drawn Zone Details sketch with island map, overall risk, four zone cards, trend, and predictions" loading="lazy"></button><figcaption><b>FIG 7</b>Lo-fi sketch, first pass.</figcaption></figure>
+          <figure><button class="zoom" type="button" aria-label="Enlarge figure 8"><img class="shot" src="ocn-11.jpeg" alt="Hand-drawn Zone Details iteration with color-coded zones on a map, zone cards, trend chart, and predictions" loading="lazy"></button><figcaption><b>FIG 8</b>Lo-fi sketch with color-coded zones.</figcaption></figure>
+          <figure><button class="zoom" type="button" aria-label="Enlarge figure 9"><img class="shot" src="ocn-12.jpeg" alt="Zone overview wireframe with zones outlined on a real map, zone risk cards, elements overview, and risk trend" loading="lazy"></button><figcaption><b>FIG 9</b>Lo-fi wireframe on a real map.</figcaption></figure>
+          <figure><button class="zoom" type="button" aria-label="Enlarge figure 10"><img class="shot" src="ocn-13.jpeg" alt="Zone overview wireframe with zone map, zone cards, salinity panel, risk trend, and an annotated legend pop-up" loading="lazy"></button><figcaption><b>FIG 10</b>Most complex lo-fi version, with legend notes.</figcaption></figure>
+        </div>
+        <h3>Mid-fi wireframes</h3>
+        <p>I led wireframing in Moqups, turning the winning sketches into mid-fi screens and iterating twice before handing off to the designers.</p>
         <div class="numbers">
-          <div><b>2 weeks</b><span>to finish the demo, instead of the planned 4</span></div>
+          <div><b>2 weeks</b><span>to finish the demo, against a 4-week deadline</span></div>
         </div>
-        <p>I also worked on the map display and a chart with one designer, and designed the map icons from the OCN logo. We treated the CEO's first meeting as a usability test, then improved navigation back to the dashboard, the AI chatbot flow, and several charts. Remaining gaps: Figma's small touch targets during live demos, objects left unclickable to save time, and validation with more users, which we addressed in the next phase.</p>
-        <figure><button class="zoom" type="button" aria-label="Enlarge figure 5"><img class="shot" src="ocn-5.png" alt="Grayscale homepage wireframe with map, navigation cards, What's New feed, and metric chart" loading="lazy"></button><figcaption><b>FIG 5</b>Homepage, mid-fi wireframe.</figcaption></figure>
         <div class="fig-pair">
-          <figure><button class="zoom" type="button" aria-label="Enlarge figure 6"><img class="shot" src="ocn-6.png" alt="Grayscale My Projects wireframe listing projects with priority tags, map thumbnails, pinned locations, and an ocean health chart" loading="lazy"></button><figcaption><b>FIG 6</b>My Projects, mid-fi wireframe.</figcaption></figure>
-          <figure><button class="zoom" type="button" aria-label="Enlarge figure 7"><img class="shot" src="ocn-7.jpeg" alt="Mapping dashboard wireframe with satellite map of the British Virgin Islands, sensor markers, overall ocean risk score of 78, element trends, and notifications" loading="lazy"></button><figcaption><b>FIG 7</b>Mapping dashboard, mid-fi wireframe.</figcaption></figure>
+          <figure><button class="zoom" type="button" aria-label="Enlarge figure 11"><img class="shot" src="ocn-home.jpeg" alt="Grayscale dashboard home page wireframe with map, navigation cards, What's New feed, metric chart, and partners" loading="lazy"></button><figcaption><b>FIG 11</b>Dashboard home page, mid-fi.</figcaption></figure>
+          <figure><button class="zoom" type="button" aria-label="Enlarge figure 12"><img class="shot" src="ocn-projects.jpeg" alt="Grayscale My Projects wireframe listing projects with priority tags, map thumbnails, pinned locations, and an ocean health chart" loading="lazy"></button><figcaption><b>FIG 12</b>My Projects page, mid-fi.</figcaption></figure>
         </div>
-        <figure><button class="zoom" type="button" aria-label="Enlarge figure 8"><img class="shot" src="ocn-8.jpeg" alt="Four dark-theme dashboard screens from the product demo showing map, risk score gauge, ocean risk trend, and water health breakdown" loading="lazy"></button><figcaption><b>FIG 8</b>Product demo.</figcaption></figure>
-        <figure><button class="zoom" type="button" aria-label="Enlarge figure 9"><img class="shot" src="ocn-9.jpeg" alt="Sensor icon states: default, hover, and activated, with descriptions of each" loading="lazy"></button><figcaption><b>FIG 9</b>Map sensor icons I designed from the OCN logo.</figcaption></figure>
+        <figure><button class="zoom" type="button" aria-label="Enlarge figure 13"><img class="shot" src="ocn-7.jpeg" alt="Dashboard home page wireframe with satellite map of the British Virgin Islands, sensor markers, overall ocean risk score of 78, element trends, and notifications" loading="lazy"></button><figcaption><b>FIG 13</b>Dashboard home page, final mid-fi iteration.</figcaption></figure>
       </div>
     </section>
 
     <section class="cs-section">
-      <h2>Developing the MVP</h2>
+      <h2>Evaluative research</h2>
       <div class="prose">
-        <p>I took the Zone Details page from lo-fi toward hi-fi. It covers a location's zones, zone health, conditions like salinity, turbidity, acidity, and temperature, and trends. Each version responded to feedback from the designers and a VP, and some cut components came back later. Some information is redacted for privacy.</p>
-        <p>Once the designs reached hi-fi, we ran limited user testing on the dashboard. It caught bugs before launch and gave us clear direction for the next iteration.</p>
-        <div class="fig-pair">
-          <figure><button class="zoom" type="button" aria-label="Enlarge figure 10"><img class="shot" src="ocn-10.jpeg" alt="Hand-drawn Zone Details sketch with island map, overall risk, four zone cards, trend, and predictions" loading="lazy"></button><figcaption><b>FIG 10</b>One of the earliest iterations.</figcaption></figure>
-          <figure><button class="zoom" type="button" aria-label="Enlarge figure 11"><img class="shot" src="ocn-11.jpeg" alt="Hand-drawn Zone Details iteration with color-coded zones on a map, zone cards, trend chart, and predictions" loading="lazy"></button><figcaption><b>FIG 11</b>Another early iteration.</figcaption></figure>
-          <figure><button class="zoom" type="button" aria-label="Enlarge figure 12"><img class="shot" src="ocn-12.jpeg" alt="Zone overview wireframe with zones outlined on a real map, zone risk cards, elements overview, and risk trend" loading="lazy"></button><figcaption><b>FIG 12</b>A later iteration after several critiques.</figcaption></figure>
-          <figure><button class="zoom" type="button" aria-label="Enlarge figure 13"><img class="shot" src="ocn-13.jpeg" alt="Zone overview mid-fi with zone map, zone cards, salinity panel, risk trend, and an annotated legend pop-up" loading="lazy"></button><figcaption><b>FIG 13</b>Mid-fi handed to the designers for hi-fi.</figcaption></figure>
-        </div>
+        <p>We treated the CEO's first investor meeting as a usability test. His feedback led to three key improvements:</p>
+        <ul>
+          <li>Easier navigation between screens</li>
+          <li>A smoother AI chatbot flow</li>
+          <li>Clearer display for several charts</li>
+        </ul>
+        <figure><button class="zoom" type="button" aria-label="Enlarge figure 14"><img class="shot" src="ocn-8.jpeg" alt="Four dark-theme dashboard screens from the product demo showing map, risk score gauge, ocean risk trend, and water health breakdown" loading="lazy"></button><figcaption><b>FIG 14</b>Dashboard demo screens.</figcaption></figure>
+        <p>We then ran usability testing on the hi-fi dashboard. It caught bugs before launch and surfaced three findings for the next iteration:</p>
+        <ul>
+          <li><strong>Users stay on the home page map.</strong> The map has its own page with more advanced features, but users defaulted to the map on the home page.</li>
+          <li><strong>The heat map was too heavy.</strong> When turned on, the heat map layer was too opaque and visually distracting.</li>
+          <li><strong>The Data page's purpose was unclear.</strong> It offers more in-depth analysis, but with charts already on the home page, users weren't sure what to do there.</li>
+        </ul>
       </div>
     </section>
 
@@ -357,10 +376,12 @@ footer .wrap{padding-block:24px;display:flex;justify-content:space-between;gap:1
       <h2>Takeaways</h2>
       <div class="prose">
         <ul>
-          <li><strong>I shaped the dashboard’s strategy, not just its screens.</strong> Resolving the 21 open questions, defining the three problems to solve before launch, and recommending the spatial data standard gave the team a clear direction for the MVP.</li>
-          <li>I worked as strategist, researcher, and lo-fi designer, and layering those roles made the product stronger.</li>
-          <li>I became the team's expert on mapping and the science, learning what I didn't know by knowing where to look.</li>
-          <li>Our user groups shifted as scope changed, and we couldn't test every iteration, so we used live products for early validation and saved user testing for the hi-fi designs.</li>
+          <li><strong>I shaped the dashboard's strategy, not just its screens.</strong> Resolving the open HMW questions, defining the three problems to solve before launch, and recommending the spatial data standard gave the team a clear direction for the MVP.</li>
+          <li><strong>Defining users is hard when you start without them.</strong> We began without knowing exactly who our user groups were, and they shifted as the scope changed.</li>
+          <li><strong>Wearing multiple hats.</strong> In a startup, roles blur, which can cause problems if responsibilities aren't clear. It also showed me that I'm strongest at strategy and enjoy working on site content and copy.</li>
+          <li><strong>Domain knowledge cuts both ways.</strong> My GIS background helped me understand the product and its users more deeply, but at times it risked standing in for the user's own voice.</li>
+          <li><strong>Complex data raises the bar.</strong> An ocean-health dashboard deals with far more complex data than a typical consumer app, and the designs had to make it readable.</li>
+          <li><strong>Cross-functional collaboration made it work.</strong> Constant feedback with Design and Strategy kept the designs grounded in research, while real-world constraints kept our recommendations realistic.</li>
         </ul>
       </div>
     </section>
